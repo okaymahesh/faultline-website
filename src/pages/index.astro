@@ -1,0 +1,852 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+---
+
+<BaseLayout>
+  <main>
+    <header class="site-header">
+      <div class="inner masthead">
+        <a class="brand-lockup" href="/" aria-label="FAULTLINE home">
+          <img class="brand-symbol" src="/faultline_logo.svg" alt="FAULTLINE" />
+          <span class="brand-divider" aria-hidden="true"></span>
+          <span class="brand-copy">
+            <span class="brand-descriptor">Institute for Statecraft, Technology and Society</span>
+            <span class="brand-subtitle">Independent research · Strategic analysis · Foresight · Intelligence</span>
+          </span>
+        </a>
+        <p class="status-pill"><span aria-hidden="true"></span>Launching 2027 · Preview active</p>
+      </div>
+    </header>
+
+    <section class="hero" aria-labelledby="positioning">
+      <div class="inner hero-grid">
+        <p class="eyebrow hero-eyebrow">Independent research institute</p>
+        <h1 id="positioning">Where systems meet, pressures accumulate, and change begins.</h1>
+        <p class="hero-lead">
+          Faultline examines the structural pressures and intersections shaping states, technology, society and the
+          international system—combining independent research, strategic analysis, foresight and intelligence.
+        </p>
+      </div>
+    </section>
+
+    <div class="editorial-divider" aria-hidden="true"><div class="inner"><span></span></div></div>
+
+    <section class="intelligence-band" aria-labelledby="intelligence-heading">
+      <div class="inner intelligence-grid">
+        <div class="intelligence-copy">
+          <p class="eyebrow dark-eyebrow">Live preview · Decision-oriented analysis</p>
+          <h2 id="intelligence-heading">Faultline Intelligence</h2>
+          <p class="intelligence-description">
+            Decision-oriented country and sector risk assessments grounded in multilateral data and cited open-source
+            reporting. Structured across five analytical dimensions and delivered to your email as a print-ready A4
+            brief.
+          </p>
+          <a
+            class="primary-button"
+            href="https://intel.faultlineinstitute.org"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Launch Faultline Intelligence <span aria-hidden="true">→</span>
+          </a>
+          <p class="disclosure">
+            AI-generated preliminary assessments — not human-reviewed. Certified analyst review available on request.
+          </p>
+        </div>
+
+        <dl class="spec-list" aria-label="Faultline Intelligence brief specifications">
+          <div class="spec-row">
+            <dt>Scope</dt>
+            <dd>Country, sector, horizon &amp; strategic concern</dd>
+          </div>
+          <div class="spec-row">
+            <dt>Output</dt>
+            <dd>5–6 page A4 brief (HTML / print-ready PDF)</dd>
+          </div>
+          <div class="spec-row">
+            <dt>Dimensions</dt>
+            <dd>Political · Regulatory · Macro/FX · Geopolitical · Operational</dd>
+          </div>
+          <div class="spec-row">
+            <dt>Evidence</dt>
+            <dd>World Bank, IMF WEO &amp; verified open sources</dd>
+          </div>
+          <div class="spec-row">
+            <dt>Status</dt>
+            <dd>Private preview · Request via email</dd>
+          </div>
+        </dl>
+      </div>
+    </section>
+
+    <div class="editorial-divider" aria-hidden="true"><div class="inner"><span></span></div></div>
+
+    <section class="architecture" aria-labelledby="architecture-heading">
+      <div class="inner">
+        <div class="architecture-grid">
+          <div class="architecture-copy">
+            <p class="eyebrow">Institute in preparation</p>
+            <h2 id="architecture-heading">Building the wider institute.</h2>
+            <p>
+              Faultline is structured around three intersecting domains rather than separate silos—Statecraft,
+              Technology and Society. Its broader research programmes, analytical products and public work are
+              currently in preparation ahead of full launch in 2027.
+            </p>
+            <p class="enquiry">
+              Institutional enquiries:
+              <a href="mailto:contact@faultlineinstitute.org">contact@faultlineinstitute.org</a>
+            </p>
+          </div>
+          <figure class="intersection-figure">
+            <svg viewBox="0 0 320 260" role="img" aria-labelledby="diagram-title diagram-description">
+              <title id="diagram-title">Three intersecting domains</title>
+              <desc id="diagram-description">
+                Statecraft, Technology and Society converge at a shared central point.
+              </desc>
+              <circle cx="112" cy="104" r="80" />
+              <circle cx="208" cy="104" r="80" />
+              <circle cx="160" cy="181" r="80" />
+              <text x="160" y="65" text-anchor="middle">STATECRAFT</text>
+              <text x="94" y="157" text-anchor="middle">TECHNOLOGY</text>
+              <text x="226" y="157" text-anchor="middle">SOCIETY</text>
+              <circle class="intersection-point" cx="160" cy="130" r="3" />
+            </svg>
+          </figure>
+        </div>
+        <div class="planned-index">
+          <p class="index-label">Planned architecture</p>
+          <p class="index-items">Research <span>·</span> Intelligence <span>·</span> Futures <span>·</span> Data <span>·</span> Lab <span>·</span> Review <span>·</span> Brief <span>·</span> Monitor <span>·</span> Forum</p>
+        </div>
+      </div>
+    </section>
+
+    <footer class="site-footer">
+      <div class="inner">
+        <div class="footer-main">
+          <p>© 2026 Faultline — Institute for Statecraft, Technology and Society</p>
+          <div class="footer-contact">
+            <span>faultlineinstitute.org</span>
+            <span class="footer-separator" aria-hidden="true">·</span>
+            <a href="mailto:contact@faultlineinstitute.org">contact@faultlineinstitute.org</a>
+          </div>
+        </div>
+        <p class="footer-note">
+          Private preview. Inquiries submitted through Faultline Intelligence are processed strictly for brief
+          generation; consult the tool's data-handling notice before submitting.
+        </p>
+      </div>
+    </footer>
+  </main>
+</BaseLayout>
+
+<style>
+  .inner {
+    width: min(100%, 1160px);
+    margin-inline: auto;
+    padding-inline: 48px;
+  }
+
+  .site-header {
+    background: var(--paper-light);
+  }
+
+  .masthead {
+    display: flex;
+    max-width: 1160px;
+    margin: 0 auto;
+    padding: 20px 24px;
+    align-items: center;
+    justify-content: space-between;
+    gap: 30px;
+    border-bottom: 1px solid var(--rule);
+  }
+
+  .brand-lockup {
+    display: flex;
+    min-width: 0;
+    align-items: center;
+    gap: 20px;
+    text-decoration: none;
+  }
+
+  .brand-symbol {
+    display: block;
+    width: auto;
+    height: 60px;
+    flex-shrink: 0;
+  }
+
+  .brand-divider {
+    width: 1px;
+    height: 44px;
+    flex-shrink: 0;
+    background: var(--rule);
+  }
+
+  .brand-copy {
+    display: flex;
+    min-width: 0;
+    flex-direction: column;
+  }
+
+  .brand-descriptor {
+    font-family: "Newsreader", Georgia, serif;
+    font-size: 1.25rem;
+    font-weight: 400;
+    line-height: 1.25;
+    margin: 0 0 4px 0;
+    color: var(--ink);
+  }
+
+  .brand-subtitle,
+  .status-pill,
+  .eyebrow,
+  .index-label {
+    font-family: "IBM Plex Mono", "Courier New", monospace;
+    font-size: 10px;
+    font-weight: 400;
+    letter-spacing: 0.075em;
+    line-height: 1.6;
+    text-transform: uppercase;
+  }
+
+  .brand-subtitle {
+    font-family: "IBM Plex Mono", monospace;
+    font-size: 0.72rem;
+    letter-spacing: 0.04em;
+    line-height: 1.3;
+    margin: 0;
+    color: var(--text-muted);
+    text-transform: none;
+  }
+
+  .status-pill {
+    display: inline-flex;
+    flex: 0 0 auto;
+    align-items: center;
+    gap: 9px;
+    margin: 0;
+    padding: 8px 10px;
+    border: 1px solid var(--rule);
+    color: var(--text-muted);
+    white-space: nowrap;
+  }
+
+  .status-pill span {
+    width: 6px;
+    height: 6px;
+    border-radius: 50%;
+    background: var(--accent);
+  }
+
+  .hero {
+    padding-block: 93px 96px;
+    background: var(--paper);
+  }
+
+  .hero-grid,
+  .architecture-grid {
+    display: grid;
+    grid-template-columns: repeat(12, minmax(0, 1fr));
+    column-gap: 24px;
+  }
+
+  .hero-eyebrow {
+    grid-column: 1 / -1;
+    margin: 0 0 23px;
+  }
+
+  .eyebrow {
+    margin: 0;
+    color: var(--text-muted);
+  }
+
+  .hero h1 {
+    grid-column: 1 / span 9;
+    max-width: 900px;
+    margin: 0;
+    font-family: "Newsreader", Georgia, serif;
+    font-size: clamp(52px, 6.4vw, 82px);
+    font-weight: 400;
+    letter-spacing: -0.045em;
+    line-height: 0.99;
+  }
+
+  .hero-lead {
+    grid-column: 7 / span 6;
+    margin: 32px 0 0;
+    color: var(--text-muted);
+    font-size: 16px;
+    line-height: 1.8;
+  }
+
+  .editorial-divider {
+    background: var(--paper);
+  }
+
+  .editorial-divider .inner {
+    position: relative;
+    height: 28px;
+  }
+
+  .editorial-divider .inner::before {
+    position: absolute;
+    top: 13px;
+    right: 48px;
+    left: 48px;
+    height: 1px;
+    background: var(--rule);
+    content: "";
+  }
+
+  .editorial-divider .inner::after {
+    position: absolute;
+    top: 5px;
+    left: 63%;
+    width: 1px;
+    height: 17px;
+    background: var(--rule);
+    content: "";
+  }
+
+  .editorial-divider span {
+    position: absolute;
+    z-index: 1;
+    top: 11px;
+    left: calc(63% - 1px);
+    width: 3px;
+    height: 5px;
+    background: var(--accent);
+  }
+
+  .intelligence-band {
+    padding-block: 69px 73px;
+    background: var(--ink);
+    color: var(--paper-light);
+  }
+
+  .intelligence-grid {
+    display: grid;
+    grid-template-columns: repeat(12, minmax(0, 1fr));
+    column-gap: 30px;
+  }
+
+  .intelligence-copy {
+    grid-column: 1 / span 7;
+    padding: 3px 14px 0 0;
+  }
+
+  .dark-eyebrow {
+    color: var(--text-muted-dark);
+  }
+
+  .intelligence-copy h2,
+  .architecture-copy h2 {
+    margin: 18px 0 16px;
+    font-family: "Newsreader", Georgia, serif;
+    font-size: clamp(42px, 5vw, 60px);
+    font-weight: 400;
+    letter-spacing: -0.035em;
+    line-height: 1.04;
+  }
+
+  .intelligence-description {
+    max-width: 620px;
+    margin: 0;
+    color: var(--text-muted-dark);
+    font-size: 15px;
+    line-height: 1.8;
+  }
+
+  .primary-button {
+    display: inline-flex;
+    min-height: 52px;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+    margin-top: 27px;
+    padding: 0 18px;
+    border: 1px solid var(--accent);
+    border-radius: 2px;
+    background: var(--accent);
+    color: var(--paper-light);
+    font-family: "IBM Plex Mono", "Courier New", monospace;
+    font-size: 12px;
+    text-decoration: none;
+    transition: background-color 140ms ease, border-color 140ms ease;
+  }
+
+  .primary-button:hover {
+    border-color: var(--accent-hover);
+    background: var(--accent-hover);
+  }
+
+  .primary-button span {
+    font-size: 17px;
+  }
+
+  .disclosure {
+    max-width: 540px;
+    margin: 13px 0 0;
+    color: var(--text-muted-dark);
+    font-size: 11px;
+    line-height: 1.65;
+  }
+
+  .spec-list {
+    grid-column: 8 / span 5;
+    align-self: stretch;
+    margin: 0;
+    padding: 4px 18px;
+    border: 1px solid var(--rule-dark);
+    background: var(--ink-elevated);
+  }
+
+  .spec-row {
+    display: grid;
+    grid-template-columns: 94px minmax(0, 1fr);
+    gap: 15px;
+    padding: 15px 0;
+    border-bottom: 1px solid var(--rule-dark);
+  }
+
+  .spec-row:last-child {
+    border-bottom: 0;
+  }
+
+  .spec-row dt {
+    color: var(--text-muted-dark);
+    font-family: "IBM Plex Mono", "Courier New", monospace;
+    font-size: 9px;
+    letter-spacing: 0.075em;
+    line-height: 1.65;
+    text-transform: uppercase;
+  }
+
+  .spec-row dd {
+    margin: 0;
+    color: var(--paper-light);
+    font-size: 12px;
+    line-height: 1.65;
+  }
+
+  .architecture {
+    padding-block: 70px 0;
+    background: var(--paper);
+  }
+
+  .architecture-copy {
+    grid-column: 1 / span 7;
+    padding-right: 36px;
+  }
+
+  .architecture-copy h2 {
+    margin: 16px 0 15px;
+    font-size: clamp(40px, 4.5vw, 54px);
+  }
+
+  .architecture-copy > p:not(.eyebrow) {
+    max-width: 650px;
+    margin: 0;
+    color: var(--text-muted);
+    font-size: 14px;
+    line-height: 1.8;
+  }
+
+  .architecture-copy .enquiry {
+    margin-top: 19px !important;
+    font-size: 12px !important;
+  }
+
+  .enquiry a {
+    text-decoration-color: var(--rule);
+    text-underline-offset: 4px;
+  }
+
+  .enquiry a:hover {
+    color: var(--accent);
+    text-decoration-color: var(--accent);
+  }
+
+  .intersection-figure {
+    grid-column: 8 / span 5;
+    display: flex;
+    min-height: 250px;
+    align-items: center;
+    justify-content: center;
+    margin: 0;
+  }
+
+  .intersection-figure svg {
+    display: block;
+    width: min(100%, 340px);
+    overflow: visible;
+  }
+
+  .intersection-figure circle {
+    fill: none;
+    stroke: var(--ink);
+    stroke-width: 1;
+  }
+
+  .intersection-figure text {
+    fill: var(--text-muted);
+    font-family: "IBM Plex Mono", "Courier New", monospace;
+    font-size: 8px;
+    letter-spacing: 1px;
+  }
+
+  .intersection-figure .intersection-point {
+    fill: var(--accent);
+    stroke: none;
+  }
+
+  .planned-index {
+    display: grid;
+    grid-template-columns: 175px minmax(0, 1fr);
+    gap: 18px;
+    margin-top: 48px;
+    padding-block: 19px 21px;
+    border-top: 1px solid var(--rule);
+    border-bottom: 1px solid var(--rule);
+  }
+
+  .index-label {
+    margin: 0;
+    color: var(--text-muted);
+  }
+
+  .index-items {
+    margin: 0;
+    color: var(--ink);
+    font-family: "IBM Plex Mono", "Courier New", monospace;
+    font-size: 10px;
+    letter-spacing: 0.025em;
+    line-height: 1.8;
+  }
+
+  .index-items span {
+    padding-inline: 5px;
+    color: var(--text-muted);
+  }
+
+  .site-footer {
+    background: var(--paper);
+  }
+
+  .footer-main {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 22px;
+    padding-block: 23px 15px;
+    color: var(--text-muted);
+    font-size: 11px;
+    line-height: 1.7;
+  }
+
+  .footer-main > p {
+    margin: 0;
+  }
+
+  .footer-contact {
+    display: flex;
+    align-items: baseline;
+    gap: 9px;
+  }
+
+  .footer-contact a {
+    text-decoration: none;
+  }
+
+  .footer-contact a:hover {
+    color: var(--accent);
+    text-decoration: underline;
+    text-underline-offset: 3px;
+  }
+
+  .footer-separator {
+    color: var(--accent);
+  }
+
+  .footer-note {
+    margin: 0;
+    padding-block: 0 25px;
+    color: var(--text-muted);
+    font-size: 10px;
+    line-height: 1.7;
+  }
+
+  @media (max-width: 800px) {
+    .inner {
+      padding-inline: 32px;
+    }
+
+    .masthead {
+      padding-inline: 24px;
+      gap: 18px;
+    }
+
+    .status-pill {
+      font-size: 8px;
+    }
+
+    .hero {
+      padding-block: 72px 75px;
+    }
+
+    .hero h1 {
+      grid-column: 1 / span 11;
+      font-size: clamp(50px, 8vw, 68px);
+    }
+
+    .hero-lead {
+      grid-column: 5 / span 8;
+    }
+
+    .intelligence-grid {
+      column-gap: 22px;
+    }
+
+    .intelligence-copy {
+      grid-column: 1 / span 6;
+      padding-right: 0;
+    }
+
+    .spec-list {
+      grid-column: 7 / span 6;
+      padding-inline: 13px;
+    }
+
+    .spec-row {
+      grid-template-columns: 75px minmax(0, 1fr);
+      gap: 10px;
+    }
+
+    .architecture-copy {
+      grid-column: 1 / span 7;
+      padding-right: 10px;
+    }
+
+    .intersection-figure {
+      grid-column: 8 / span 5;
+    }
+
+    .planned-index {
+      grid-template-columns: 140px minmax(0, 1fr);
+    }
+
+    .footer-main {
+      align-items: flex-start;
+      flex-direction: column;
+      gap: 7px;
+    }
+  }
+
+  @media (max-width: 640px) {
+    .masthead {
+      align-items: flex-start;
+      flex-direction: column;
+      gap: 15px;
+      padding-block: 21px 17px;
+      padding-inline: 24px;
+    }
+
+    .brand-lockup {
+      width: 100%;
+      max-width: 100%;
+      gap: 12px;
+    }
+
+    .brand-symbol {
+      height: 48px;
+    }
+
+    .brand-divider {
+      display: none;
+    }
+
+    .brand-copy {
+      flex: 1 1 auto;
+      min-width: 0;
+    }
+
+    .status-pill {
+      margin-left: 74px;
+      font-size: 8px;
+    }
+  }
+
+  @media (max-width: 600px) {
+    .inner {
+      padding-inline: 22px;
+    }
+
+    .masthead {
+      align-items: flex-start;
+      flex-direction: column;
+      gap: 15px;
+      padding-block: 21px 17px;
+    }
+
+    .brand-lockup {
+      gap: 12px;
+    }
+
+    .brand-symbol {
+      height: 48px;
+    }
+
+    .brand-divider {
+      display: none;
+    }
+
+    .brand-descriptor {
+      font-size: 14px;
+    }
+
+    .brand-subtitle {
+      max-width: 290px;
+      font-size: 8px;
+      line-height: 1.55;
+    }
+
+    .hero {
+      padding-block: 56px 58px;
+    }
+
+    .hero-grid,
+    .architecture-grid {
+      grid-template-columns: repeat(6, minmax(0, 1fr));
+      column-gap: 15px;
+    }
+
+    .hero-eyebrow {
+      grid-column: 1 / -1;
+      margin-bottom: 18px;
+    }
+
+    .hero h1 {
+      grid-column: 1 / -1;
+      font-size: clamp(47px, 13vw, 65px);
+      line-height: 1;
+    }
+
+    .hero-lead {
+      grid-column: 2 / -1;
+      margin-top: 24px;
+      font-size: 14px;
+      line-height: 1.75;
+    }
+
+    .editorial-divider .inner {
+      height: 23px;
+    }
+
+    .editorial-divider .inner::before {
+      right: 22px;
+      left: 22px;
+      top: 11px;
+    }
+
+    .editorial-divider .inner::after {
+      top: 3px;
+      height: 17px;
+    }
+
+    .editorial-divider span {
+      top: 9px;
+    }
+
+    .intelligence-band {
+      padding-block: 49px 51px;
+    }
+
+    .intelligence-grid {
+      grid-template-columns: 1fr;
+      row-gap: 31px;
+    }
+
+    .intelligence-copy,
+    .spec-list {
+      grid-column: 1;
+    }
+
+    .intelligence-copy h2 {
+      margin-top: 15px;
+      font-size: 47px;
+    }
+
+    .intelligence-description {
+      font-size: 14px;
+    }
+
+    .primary-button {
+      width: 100%;
+      justify-content: space-between;
+      font-size: 11px;
+    }
+
+    .spec-list {
+      padding-inline: 13px;
+    }
+
+    .spec-row {
+      grid-template-columns: 76px minmax(0, 1fr);
+    }
+
+    .architecture {
+      padding-top: 51px;
+    }
+
+    .architecture-copy {
+      grid-column: 1 / -1;
+      padding-right: 0;
+    }
+
+    .architecture-copy h2 {
+      font-size: 43px;
+    }
+
+    .architecture-copy > p:not(.eyebrow) {
+      font-size: 13px;
+    }
+
+    .intersection-figure {
+      grid-column: 1 / -1;
+      min-height: 225px;
+      margin-top: 14px;
+    }
+
+    .intersection-figure svg {
+      width: min(100%, 310px);
+    }
+
+    .planned-index {
+      grid-template-columns: 1fr;
+      gap: 8px;
+      margin-top: 25px;
+      padding-block: 15px 17px;
+    }
+
+    .index-items {
+      font-size: 9px;
+      line-height: 2;
+    }
+
+    .footer-main {
+      padding-top: 19px;
+      font-size: 10px;
+    }
+
+    .footer-contact {
+      flex-wrap: wrap;
+      gap: 6px;
+    }
+
+    .footer-note {
+      padding-bottom: 20px;
+      font-size: 9px;
+    }
+  }
+</style>
